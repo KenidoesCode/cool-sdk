@@ -4,3 +4,6 @@ dist/
 .DS_Store
 coverage/
 *.tgz
+
+# Downloaded KAT vector fixtures (NIST ACVP / Wycheproof) — fetched on demand, not committed.
+scripts/kat-vectors/

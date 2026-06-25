@@ -1,6 +1,8 @@
 {
   "name": "@northwind/cool-sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "private": true,
+  "//": "TODO (post-incorporation, human-only): the @northwind scope requires creating that npm org first. Then set publishConfig.access=public, remove \"private\": true, run npm publish --dry-run, then npm publish. npm publish is irreversible and this is pre-audit. See ../LAUNCH.md.",
   "description": "CooL SDK — turn one AI call into a signed, self-verifying, offline-verifiable receipt. Proves what was computed and that the record is unforged; nothing about correctness, fairness, or safety.",
   "license": "Apache-2.0",
   "type": "module",
@@ -28,6 +30,11 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "vectors": "npm run build && node scripts/generate-vectors.mjs",
+    "fuzz": "npm run build && node scripts/fuzz.mjs",
+    "kat": "npm run build && node scripts/kat.mjs",
+    "crosscheck:merkle": "npm run build && node scripts/merkle-rfc6962.mjs",
+    "crosscheck:cbor": "npm run build && node scripts/cbor-adversarial.mjs",
+    "negauth": "npm run build && node scripts/negauth.mjs",
     "prepack": "npm run build"
   },
   "dependencies": {

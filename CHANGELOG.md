@@ -4,6 +4,22 @@ All notable changes to `@northwind/cool-sdk` are documented here. The format fol
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.1] — 2026-06-25
+
+### Added
+- Independent verification harness under `scripts/`: a 5,000-iteration fuzzer,
+  official known-answer tests (SHA-256/FIPS-180, Ed25519/Wycheproof, ML-DSA-65/NIST
+  ACVP), an RFC 6962 cross-check (published vectors + an independent implementation),
+  a canonical-CBOR adversarial test, and negative-authentication tests.
+- `test/internals.test.ts` (+28 unit tests; 73 total) closing mutation-testing blind
+  spots in verdict wording, the external-witness threshold, and the crypto/encoding
+  primitives. `stryker.config.json` documents the (on-demand) mutation-testing setup.
+
+### Changed
+- Attribution updated to "© 2026 Pranauv Shrinaath S. · NorthWind Cipher (in
+  incorporation)"; `CooL™` trademark pending. Package marked `private` pending the
+  creation of the `@northwind` npm org (see ../LAUNCH.md). No API or format changes.
+
 ## [0.1.0] — 2026-06-22
 
 First open-core release.

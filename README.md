@@ -1,5 +1,7 @@
 # @northwind/cool-sdk
 
+_© 2026 Pranauv Shrinaath S. · CooL is a project of NorthWind Cipher (in incorporation) · CooL™ trademark pending._
+
 [![CI](https://github.com/northwind-cipher/cool-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/northwind-cipher/cool-sdk/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
@@ -92,4 +94,4 @@ Pre-audit software. Example keys are throwaway demo material. See [SECURITY.md](
 
 ## Licence
 
-[Apache-2.0](LICENSE). © NorthWind Cipher Pvt Ltd.
+[Apache-2.0](LICENSE). © NorthWind Cipher (in incorporation).
