@@ -1,0 +1,54 @@
+{
+  "name": "@northwind/cool-sdk",
+  "version": "0.1.0",
+  "description": "CooL SDK — turn one AI call into a signed, self-verifying, offline-verifiable receipt. Proves what was computed and that the record is unforged; nothing about correctness, fairness, or safety.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "vectors": "npm run build && node scripts/generate-vectors.mjs",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@noble/curves": "1.9.1",
+    "@noble/hashes": "1.8.0",
+    "@noble/post-quantum": "0.4.1",
+    "ajv": "8.20.0",
+    "cbor2": "1.12.0",
+    "ulid": "2.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.0",
+    "typescript": "5.8.3",
+    "vitest": "3.2.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/northwind-cipher/cool-sdk.git"
+  },
+  "homepage": "https://github.com/northwind-cipher/cool-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/northwind-cipher/cool-sdk/issues"
+  }
+}
